@@ -114,7 +114,6 @@ xdg-open index.html    # Linux
 2. اذهب إلى **Settings → Pages**
 3. اختر المصدر: `Deploy from a branch` → `main` → `/ (root)`
 4. احفظ الإعدادات وانتظر دقيقة
-5. الموقع سيُنشر على: `https://USERNAME.github.io/synthetic-ai-agency/`
 
 ---
 
